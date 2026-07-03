@@ -1,0 +1,111 @@
+{
+  "books": [
+    {
+      "id": "faith",
+      "title": "الإيمان",
+      "icon": "☝️",
+      "description": "أحاديث العقيدة والإخلاص واليقين والتوحيد.",
+      "file": "faith.json"
+    },
+    {
+      "id": "prayer",
+      "title": "الصلاة",
+      "icon": "🕌",
+      "description": "أحاديث الصلاة، فضلها، الجماعة، الخشوع، والمحافظة عليها.",
+      "file": "prayer.json"
+    },
+    {
+      "id": "quran",
+      "title": "القرآن",
+      "icon": "📖",
+      "description": "أحاديث فضل القرآن وتلاوته وتعلمه وتعليمه.",
+      "file": "quran.json"
+    },
+    {
+      "id": "dua",
+      "title": "الدعاء",
+      "icon": "🤲",
+      "description": "أحاديث فضل الدعاء وآدابه وأوقات الإجابة.",
+      "file": "dua.json"
+    },
+    {
+      "id": "morals",
+      "title": "الأخلاق",
+      "icon": "🌿",
+      "description": "أحاديث حسن الخلق والصدق والحلم وحفظ اللسان.",
+      "file": "morals.json"
+    }
+  ],
+  "chapters": {
+    "faith": [
+      {
+        "id": "intention",
+        "title": "الإخلاص والنية",
+        "description": "أحاديث في تصحيح النية وإخلاص العمل لله."
+      },
+      {
+        "id": "pillars",
+        "title": "أركان الإسلام",
+        "description": "الأحاديث الجامعة لأصول الدين."
+      }
+    ],
+    "prayer": [
+      {
+        "id": "prayer-status",
+        "title": "مكانة الصلاة",
+        "description": "أحاديث في عظم شأن الصلاة."
+      },
+      {
+        "id": "jamaah",
+        "title": "صلاة الجماعة",
+        "description": "أحاديث في فضل الجماعة والمحافظة عليها."
+      },
+      {
+        "id": "khushu",
+        "title": "الخشوع في الصلاة",
+        "description": "أحاديث ومعانٍ تعين على حضور القلب."
+      },
+      {
+        "id": "rawatib",
+        "title": "السنن الرواتب",
+        "description": "أحاديث في النوافل التابعة للفرائض."
+      }
+    ],
+    "quran": [
+      {
+        "id": "learn-quran",
+        "title": "تعلم القرآن",
+        "description": "فضل تعلم القرآن وتعليمه."
+      },
+      {
+        "id": "recitation",
+        "title": "تلاوة القرآن",
+        "description": "أحاديث في القراءة والتدبر."
+      }
+    ],
+    "dua": [
+      {
+        "id": "dua-status",
+        "title": "مكانة الدعاء",
+        "description": "أحاديث تبين عظم الدعاء."
+      },
+      {
+        "id": "dua-adab",
+        "title": "آداب الدعاء",
+        "description": "ما يعين على قبول الدعاء."
+      }
+    ],
+    "morals": [
+      {
+        "id": "good-morals",
+        "title": "حسن الخلق",
+        "description": "أحاديث في كمال الأخلاق."
+      },
+      {
+        "id": "tongue",
+        "title": "حفظ اللسان",
+        "description": "أحاديث في الكلام والصمت."
+      }
+    ]
+  }
+}

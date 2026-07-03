@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>القرآن الكريم | منهاج</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <img src="images/logo.png" alt="شعار منهاج">
+      <div class="logo-text">
+        <strong>منهاج</strong>
+        <small>رحلتك اليومية إلى القرآن والسنة</small>
+      </div>
+    </a>
+
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="quran.html">القرآن</a>
+      <a href="hadith.html">الأحاديث</a>
+      <a href="adhkar.html">الأذكار</a>
+      <a href="stories.html">القصص</a>
+      <a href="videos.html">الفيديوهات</a>
+      <a href="prayer.html">الصلاة</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="quran-section">
+
+      <div class="quran-top">
+        <span class="quran-label">القرآن الكريم</span>
+        <h1>سور القرآن الكريم</h1>
+        <p>تصفح جميع سور القرآن الكريم، وابحث باسم السورة أو رقمها بسهولة.</p>
+      </div>
+
+      <div class="last-read-banner" id="lastReadBanner" style="display: none;">
+        <div>
+          <span>آخر موضع وصلت إليه</span>
+          <h3 id="lastReadTitle">...</h3>
+          <p id="lastReadText">...</p>
+        </div>
+
+        <a id="continueReadingLink" href="#">متابعة القراءة</a>
+      </div>
+
+      <div class="quran-tools">
+        <input
+          type="text"
+          id="surahSearch"
+          placeholder="إبحث عن إسم أو رقم السورة , مثال : البقرة , 2 ..."
+          autocomplete="off"
+        >
+      </div>
+
+      <div class="surah-grid" id="surahGrid"></div>
+
+    </section>
+  </main>
+
+  <button class="back-to-top" id="backToTop" type="button">↑</button>
+
+  <script src="js/main.js"></script>
+  <script src="js/quran.js"></script>
+</body>
+</html>
